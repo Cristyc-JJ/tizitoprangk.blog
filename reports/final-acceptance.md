@@ -1,4 +1,4 @@
-# 梯子TOP榜（tiziranktop.blog）V5.0 最终验收报告（final-acceptance）
+# 梯子TOP榜（tizitoprangk.blog）V5.0 最终验收报告（final-acceptance）
 
 - **本地预览地址**：`http://localhost:4190/`（当前已保持运行）
 - **构建与检查**：

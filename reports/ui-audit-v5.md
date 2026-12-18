@@ -1,4 +1,4 @@
-# 梯子TOP榜（tiziranktop.blog）V5.0 全站 UI/UX 体检审计报告
+# 梯子TOP榜（tizitoprangk.blog）V5.0 全站 UI/UX 体检审计报告
 
 - **审计对象**：`C:\Users\Administrator\Desktop\tizitoprangk.blog`（`http://localhost:4190/`）
 - **审计时间**：`2026-12-18`

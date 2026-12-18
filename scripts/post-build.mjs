@@ -2,8 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const DIST_DIR = path.resolve('docs/.vitepress/dist');
-const ORIGIN = 'https://tiziranktop.blog';
-const ALLOW_INDEX = process.env.VITE_ALLOW_INDEX === 'true';
+const ORIGIN = 'https://tizitoprangk.blog';
+const ALLOW_INDEX = process.env.VITE_ALLOW_INDEX !== 'false';
 
 if (!fs.existsSync(DIST_DIR)) {
   console.error('dist directory not found:', DIST_DIR);
@@ -59,7 +59,7 @@ const items = htmlFiles.slice(0, 40).map((file) => {
 const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>梯子TOP榜（tiziranktop.blog）</title>
+    <title>梯子TOP榜（tizitoprangk.blog）</title>
     <link>${ORIGIN}</link>
     <description>2026-2027 中文梯子推荐、4D 立体排行榜、品牌评测与网络知识百科门户</description>
     <language>zh-CN</language>

@@ -11,7 +11,7 @@
 | `knowledge` | 27 | 559 | 20.7 |
 | `ranking` | 8 | 12 | 1.5 |
 | `recommend` | 11 | 438 | 39.8 |
-| `scenarios` | 19 | 334 | 17.6 |
+| `scenarios` | 22 | 473 | 21.5 |
 | `tools` | 4 | 14 | 3.5 |
 | `troubleshooting` | 16 | 278 | 17.4 |
 | `tutorials` | 12 | 210 | 17.5 |

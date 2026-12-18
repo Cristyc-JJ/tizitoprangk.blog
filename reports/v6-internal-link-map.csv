@@ -1666,28 +1666,19 @@
 /recommend/which-is-best,recommend,"套餐对比计算器",/comparison/,是
 /recommend/which-is-best,recommend,"Clash Verge Rev 教程",/tutorials/clash-verge-rev,是
 /recommend/which-is-best,recommend,"Shadowrocket 教程",/tutorials/shadowrocket,是
-/scenarios/ai-api-vs-web,scenarios,"Clash Verge Rev",/tutorials/clash-verge-rev,是
-/scenarios/ai-api-vs-web,scenarios,"FlClash",/tutorials/flclash,是
-/scenarios/ai-api-vs-web,scenarios,"TUN 模式",/knowledge/tun-mode,是
-/scenarios/ai-api-vs-web,scenarios,"网页正常但 API 失败排查",/troubleshooting/ai-web-ok-api-fail,是
-/scenarios/ai-api-vs-web,scenarios,"边缘节点（120GB/1x）",/brands/bianyuanjiedian,是
-/scenarios/ai-api-vs-web,scenarios,"极连云（100GB+/1x）",/brands/jilianyun,是
-/scenarios/ai-api-vs-web,scenarios,"选型助手",/tools/selector,是
-/scenarios/ai-api-vs-web,scenarios,"晚高峰拥堵机制",/knowledge/peak-congestion,是
-/scenarios/ai-api-vs-web,scenarios,"分流规则",/knowledge/routing-rules,是
-/scenarios/ai-api-vs-web,scenarios,"节点地区选择指南",/knowledge/region-selection,是
-/scenarios/ai-api-vs-web,scenarios,"DNS 污染与泄漏",/troubleshooting/dns-pollution-leak,是
-/scenarios/ai-api-vs-web,scenarios,"Clash Verge Rev",/tutorials/clash-verge-rev,是
-/scenarios/ai-api-vs-web,scenarios,"FlClash",/tutorials/flclash,是
-/scenarios/ai-api-vs-web,scenarios,"TUN 模式故障排查",/troubleshooting/tun-mode-error,是
-/scenarios/ai-api-vs-web,scenarios,"TLS 握手失败排查",/troubleshooting/tls-handshake-fail,是
-/scenarios/ai-api-vs-web,scenarios,"IPLC 专线",/knowledge/iplc,是
-/scenarios/ai-api-vs-web,scenarios,"IEPL 专线",/knowledge/iepl,是
-/scenarios/ai-api-vs-web,scenarios,"边缘节点（120GB/1x）",/brands/bianyuanjiedian,是
-/scenarios/ai-api-vs-web,scenarios,"边缘节点 200GB 不限时一次性套餐（¥168）",/brands/bianyuanjiedian,是
-/scenarios/ai-api-vs-web,scenarios,"购买前验证清单",/guides/pre-purchase-verification,是
-/scenarios/ai-api-vs-web,scenarios,"TUN 模式",/knowledge/tun-mode,是
-/scenarios/ai-api-vs-web,scenarios,"低延迟但网页慢的本质原因",/troubleshooting/low-ping-slow-web,是
+/scenarios/ai-api-vs-web,scenarios,"TUN 模式完整解析",/knowledge/tun-mode,是
+/scenarios/ai-api-vs-web,scenarios,"AI 流式输出中断排查",/scenarios/ai-streaming-interrupt,是
+/scenarios/ai-api-vs-web,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
+/scenarios/ai-api-vs-web,scenarios,"快狸（Kuaili）50GB 小包",/brands/kuaili,是
+/scenarios/ai-api-vs-web,scenarios,"可信云",/brands/kexinyun,是
+/scenarios/ai-api-vs-web,scenarios,"快狸",/brands/kuaili,是
+/scenarios/ai-api-vs-web,scenarios,"使用场景专题总览",/scenarios/,是
+/scenarios/ai-api-vs-web,scenarios,"AI 编程工具（Cursor / Claude Code）代理配置指南",/scenarios/ai-coding-tools,是
+/scenarios/ai-api-vs-web,scenarios,"AI 工具梯子通用选型指南",/scenarios/ai-tools,是
+/scenarios/ai-api-vs-web,scenarios,"AI 流式输出中断与卡死排查",/scenarios/ai-streaming-interrupt,是
+/scenarios/ai-api-vs-web,scenarios,"AI 长上下文卡死排查指南",/scenarios/ai-long-context,是
+/scenarios/ai-api-vs-web,scenarios,"TUN 模式是什么：虚拟网卡与混合栈解析",/knowledge/tun-mode,是
+/scenarios/ai-api-vs-web,scenarios,"Clash Verge Rev 使用教程",/tutorials/clash-verge-rev,是
 /scenarios/ai-api-vs-web,scenarios,"IPLC/IEPL 专线",/knowledge/iplc-vs-iepl,是
 /scenarios/ai-coding-tools,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
 /scenarios/ai-coding-tools,scenarios,"速界",/brands/sujie,是
@@ -1701,6 +1692,7 @@
 /scenarios/ai-coding-tools,scenarios,"可信云",/brands/kexinyun,是
 /scenarios/ai-coding-tools,scenarios,"快狸",/brands/kuaili,是
 /scenarios/ai-coding-tools,scenarios,"购前核验指南",/guides/pre-purchase-verification,是
+/scenarios/ai-coding-tools,scenarios,"边缘节点",/brands/bianyuanjiedian,是
 /scenarios/ai-coding-tools,scenarios,"使用场景专题总览",/scenarios/,是
 /scenarios/ai-coding-tools,scenarios,"AI 工具梯子通用选型指南",/scenarios/ai-tools,是
 /scenarios/ai-coding-tools,scenarios,"AI API 与网页版代理差异对比",/scenarios/ai-api-vs-web,是
@@ -1708,6 +1700,44 @@
 /scenarios/ai-coding-tools,scenarios,"TUN 模式是什么：虚拟网卡与混合栈解析",/knowledge/tun-mode,是
 /scenarios/ai-coding-tools,scenarios,"Clash Verge Rev 使用教程",/tutorials/clash-verge-rev,是
 /scenarios/ai-coding-tools,scenarios,"AI 流式输出中断与卡死排查",/scenarios/ai-upload-streaming-fix,是
+/scenarios/ai-long-context,scenarios,"AI 流式输出中断排查",/scenarios/ai-streaming-interrupt,是
+/scenarios/ai-long-context,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/ai-long-context,scenarios,"速界",/brands/sujie,是
+/scenarios/ai-long-context,scenarios,"TUN 模式完整解析",/knowledge/tun-mode,是
+/scenarios/ai-long-context,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/ai-long-context,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/ai-long-context,scenarios,"速界",/brands/sujie,是
+/scenarios/ai-long-context,scenarios,"AI 流式输出中断排查",/scenarios/ai-streaming-interrupt,是
+/scenarios/ai-long-context,scenarios,"购前核验完整指南",/guides/pre-purchase-verification,是
+/scenarios/ai-long-context,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
+/scenarios/ai-long-context,scenarios,"速界",/brands/sujie,是
+/scenarios/ai-long-context,scenarios,"可信云",/brands/kexinyun,是
+/scenarios/ai-long-context,scenarios,"快狸 50GB 小包",/brands/kuaili,是
+/scenarios/ai-long-context,scenarios,"使用场景专题总览",/scenarios/,是
+/scenarios/ai-long-context,scenarios,"AI 流式输出中断与卡死排查指南",/scenarios/ai-streaming-interrupt,是
+/scenarios/ai-long-context,scenarios,"AI 文件上传失败排查指南",/scenarios/ai-upload-fail,是
+/scenarios/ai-long-context,scenarios,"AI API 与网页版代理差异对比",/scenarios/ai-api-vs-web,是
+/scenarios/ai-long-context,scenarios,"AI 编程工具（Cursor / Claude Code）代理配置",/scenarios/ai-coding-tools,是
+/scenarios/ai-long-context,scenarios,"IEPL 专线原理解析",/knowledge/iepl,是
+/scenarios/ai-long-context,scenarios,"TUN 模式是什么：虚拟网卡与混合栈解析",/knowledge/tun-mode,是
+/scenarios/ai-streaming-interrupt,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
+/scenarios/ai-streaming-interrupt,scenarios,"速界",/brands/sujie,是
+/scenarios/ai-streaming-interrupt,scenarios,"极连云",/brands/jilianyun,是
+/scenarios/ai-streaming-interrupt,scenarios,"AI 编程工具配置",/scenarios/ai-coding-tools,是
+/scenarios/ai-streaming-interrupt,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/ai-streaming-interrupt,scenarios,"如何判断梯子稳定性",/guides/how-to-judge-stability,是
+/scenarios/ai-streaming-interrupt,scenarios,"购前核验指南",/guides/pre-purchase-verification,是
+/scenarios/ai-streaming-interrupt,scenarios,"海外办公指南",/scenarios/overseas-work,是
+/scenarios/ai-streaming-interrupt,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/ai-streaming-interrupt,scenarios,"快狸 50GB 小包",/brands/kuaili,是
+/scenarios/ai-streaming-interrupt,scenarios,"购前核验完整指南",/guides/pre-purchase-verification,是
+/scenarios/ai-streaming-interrupt,scenarios,"使用场景专题总览",/scenarios/,是
+/scenarios/ai-streaming-interrupt,scenarios,"AI 长上下文卡死排查指南",/scenarios/ai-long-context,是
+/scenarios/ai-streaming-interrupt,scenarios,"AI 文件上传失败排查指南",/scenarios/ai-upload-fail,是
+/scenarios/ai-streaming-interrupt,scenarios,"AI 编程工具（Cursor / Claude Code）代理配置",/scenarios/ai-coding-tools,是
+/scenarios/ai-streaming-interrupt,scenarios,"AI API 与网页版代理差异对比",/scenarios/ai-api-vs-web,是
+/scenarios/ai-streaming-interrupt,scenarios,"IEPL 专线原理解析",/knowledge/iepl,是
+/scenarios/ai-streaming-interrupt,scenarios,"如何判断梯子稳定性",/guides/how-to-judge-stability,是
 /scenarios/ai-tools,scenarios,"AI 文件上传失败排查",/scenarios/ai-upload-streaming-fix,是
 /scenarios/ai-tools,scenarios,"ChatGPT 梯子指南",/scenarios/chatgpt,是
 /scenarios/ai-tools,scenarios,"Claude 稳定连接指南",/scenarios/claude,是
@@ -1734,6 +1764,21 @@
 /scenarios/ai-tools,scenarios,"AI API 与网页版代理差异对比",/scenarios/ai-api-vs-web,是
 /scenarios/ai-tools,scenarios,"AI 文件上传失败排查指南",/scenarios/ai-upload-streaming-fix,是
 /scenarios/ai-tools,scenarios,"AI 长上下文卡死与流式输出中断排查",/scenarios/ai-upload-streaming-fix,是
+/scenarios/ai-upload-fail,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
+/scenarios/ai-upload-fail,scenarios,"速界",/brands/sujie,是
+/scenarios/ai-upload-fail,scenarios,"极连云",/brands/jilianyun,是
+/scenarios/ai-upload-fail,scenarios,"节点倍率是什么",/knowledge/node-multiplier,是
+/scenarios/ai-upload-fail,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/ai-upload-fail,scenarios,"极连云",/brands/jilianyun,是
+/scenarios/ai-upload-fail,scenarios,"速界",/brands/sujie,是
+/scenarios/ai-upload-fail,scenarios,"购前核验指南",/guides/pre-purchase-verification,是
+/scenarios/ai-upload-fail,scenarios,"使用场景专题总览",/scenarios/,是
+/scenarios/ai-upload-fail,scenarios,"AI 工具梯子通用选型指南",/scenarios/ai-tools,是
+/scenarios/ai-upload-fail,scenarios,"AI 长上下文卡死排查指南",/scenarios/ai-long-context,是
+/scenarios/ai-upload-fail,scenarios,"AI 流式输出中断排查指南",/scenarios/ai-streaming-interrupt,是
+/scenarios/ai-upload-fail,scenarios,"ChatGPT 梯子推荐与报错排查",/scenarios/chatgpt,是
+/scenarios/ai-upload-fail,scenarios,"Claude 稳定连接与防封号指南",/scenarios/claude,是
+/scenarios/ai-upload-fail,scenarios,"分流规则原理与自定义写法",/knowledge/routing-rules,是
 /scenarios/ai-upload-streaming-fix,scenarios,"边缘节点（120GB/1x）",/brands/bianyuanjiedian,是
 /scenarios/ai-upload-streaming-fix,scenarios,"极连云（100GB+/1x）",/brands/jilianyun,是
 /scenarios/ai-upload-streaming-fix,scenarios,"选型助手",/tools/selector,是
@@ -1757,27 +1802,27 @@
 /scenarios/ai-upload-streaming-fix,scenarios,"TUN 模式",/knowledge/tun-mode,是
 /scenarios/ai-upload-streaming-fix,scenarios,"Hysteria2 协议科普",/knowledge/hysteria2,是
 /scenarios/ai-upload-streaming-fix,scenarios,"TCP 连接异常排查",/troubleshooting/tcp-connection-error,是
+/scenarios/android,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
+/scenarios/android,scenarios,"快狸 50GB 小包",/brands/kuaili,是
+/scenarios/android,scenarios,"极连云",/brands/jilianyun,是
 /scenarios/android,scenarios,"FlClash 教程",/tutorials/flclash,是
-/scenarios/android,scenarios,"边缘节点（120GB/1x）",/brands/bianyuanjiedian,是
-/scenarios/android,scenarios,"神行加速",/brands/shenxingjiasu,是
-/scenarios/android,scenarios,"速界",/brands/sujie,是
+/scenarios/android,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/android,scenarios,"购前核验指南",/guides/pre-purchase-verification,是
+/scenarios/android,scenarios,"快狸 50GB 小包",/brands/kuaili,是
+/scenarios/android,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/android,scenarios,"边缘节点",/brands/bianyuanjiedian,是
 /scenarios/android,scenarios,"极连云",/brands/jilianyun,是
-/scenarios/android,scenarios,"选型助手",/tools/selector,是
-/scenarios/android,scenarios,"Android 梯子使用指南",/tutorials/android-guide,是
-/scenarios/android,scenarios,"节点地区选择指南",/knowledge/region-selection,是
-/scenarios/android,scenarios,"手机移动网络优化",/scenarios/mobile,是
-/scenarios/android,scenarios,"TLS 握手失败",/troubleshooting/tls-handshake-fail,是
-/scenarios/android,scenarios,"DNS 解析与防泄漏指南",/knowledge/dns,是
-/scenarios/android,scenarios,"快狸 ¥15/50GB",/brands/kuaili,是
-/scenarios/android,scenarios,"可信云 ¥15/60GB",/brands/kexinyun,是
-/scenarios/android,scenarios,"边缘节点（120GB/1x）",/brands/bianyuanjiedian,是
-/scenarios/android,scenarios,"神行加速",/brands/shenxingjiasu,是
-/scenarios/android,scenarios,"极连云",/brands/jilianyun,是
-/scenarios/android,scenarios,"速界",/brands/sujie,是
-/scenarios/android,scenarios,"边缘节点 200GB 不限时一次性套餐（¥168）",/brands/bianyuanjiedian,是
-/scenarios/android,scenarios,"购买前验证清单",/guides/pre-purchase-verification,是
+/scenarios/android,scenarios,"大佬云",/brands/dalaoyun,是
+/scenarios/android,scenarios,"使用场景专题总览",/scenarios/,是
+/scenarios/android,scenarios,"Android 科学上网完整教程",/tutorials/android-guide,是
+/scenarios/android,scenarios,"FlClash 全平台使用教程",/tutorials/flclash,是
+/scenarios/android,scenarios,"移动端（4G/5G）梯子选型与防断流",/scenarios/mobile,是
+/scenarios/android,scenarios,"iPhone 场景深度使用与避坑",/scenarios/iphone,是
+/scenarios/android,scenarios,"Hysteria2 协议原理与弱网提速",/knowledge/hysteria2,是
+/scenarios/android,scenarios,"订阅更新失败的原因与排查",/knowledge/subscription-errors,是
 /scenarios/android,scenarios,"FlClash",/tutorials/flclash,是
-/scenarios/android,scenarios,"速界",/brands/sujie,是
+/scenarios/android,scenarios,"购买前验证清单",/guides/pre-purchase-verification,是
+/scenarios/android,scenarios,"套餐单价计算器",/comparison/,是
 /scenarios/chatgpt,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
 /scenarios/chatgpt,scenarios,"快狸（Kuaili）",/brands/kuaili,是
 /scenarios/chatgpt,scenarios,"TUN 模式完整解析",/knowledge/tun-mode,是
@@ -1811,13 +1856,77 @@
 /scenarios/claude,scenarios,"AI 长上下文卡死与流式输出中断排查",/scenarios/ai-upload-streaming-fix,是
 /scenarios/claude,scenarios,"分流规则原理与自定义写法",/knowledge/routing-rules,是
 /scenarios/claude,scenarios,"Clash Verge Rev 使用教程",/tutorials/clash-verge-rev,是
+/scenarios/claude,scenarios,"热点正常但宽带失败排查",/troubleshooting/hotspot-ok-broadband-fail,是
 /scenarios/daily-browsing,scenarios,"快狸 ¥15/50GB",/brands/kuaili,是
 /scenarios/daily-browsing,scenarios,"可信云 ¥15/60GB",/brands/kexinyun,是
 /scenarios/daily-browsing,scenarios,"边缘节点标准月付 120GB",/brands/bianyuanjiedian,是
-/scenarios/daily-browsing,scenarios,"边缘节点 200GB 不限时一次性套餐",/brands/bianyuanjiedian,是
+/scenarios/daily-browsing,scenarios,"边缘节点 200GB 不限时一次性套餐（¥168）",/brands/bianyuanjiedian,是
+/scenarios/daily-browsing,scenarios,"Clash Verge Rev",/tutorials/clash-verge-rev,是
+/scenarios/daily-browsing,scenarios,"FlClash",/tutorials/flclash,是
+/scenarios/daily-browsing,scenarios,"Shadowrocket",/tutorials/shadowrocket,是
+/scenarios/daily-browsing,scenarios,"付费与免费梯子对比",/guides/paid-vs-free,是
+/scenarios/daily-browsing,scenarios,"选型助手",/tools/selector,是
+/scenarios/daily-browsing,scenarios,"DNS 解析与防泄漏指南",/knowledge/dns,是
+/scenarios/daily-browsing,scenarios,"IP 类型与纯净度解析",/knowledge/ip-types,是
+/scenarios/daily-browsing,scenarios,"分流规则",/knowledge/routing-rules,是
+/scenarios/daily-browsing,scenarios,"节点地区选择指南",/knowledge/region-selection,是
+/scenarios/daily-browsing,scenarios,"订阅拉取失败排查",/troubleshooting/subscription-fetch-fail,是
+/scenarios/daily-browsing,scenarios,"Clash Verge Rev",/tutorials/clash-verge-rev,是
+/scenarios/daily-browsing,scenarios,"FlClash",/tutorials/flclash,是
+/scenarios/daily-browsing,scenarios,"Clash 规则报错排查",/troubleshooting/clash-rule-error,是
+/scenarios/daily-browsing,scenarios,"Shadowrocket",/tutorials/shadowrocket,是
+/scenarios/daily-browsing,scenarios,"Stash",/tutorials/stash,是
+/scenarios/daily-browsing,scenarios,"FlClash",/tutorials/flclash,是
+/scenarios/daily-browsing,scenarios,"Android 梯子使用指南",/tutorials/android-guide,是
+/scenarios/daily-browsing,scenarios,"付费与免费梯子对比",/guides/paid-vs-free,是
+/scenarios/daily-browsing,scenarios,"快狸 ¥15/50GB",/brands/kuaili,是
+/scenarios/daily-browsing,scenarios,"可信云 ¥15/60GB",/brands/kexinyun,是
+/scenarios/daily-browsing,scenarios,"边缘节点 200GB 不限时一次性套餐（¥168）",/brands/bianyuanjiedian,是
+/scenarios/daily-browsing,scenarios,"边缘节点标准月付 120GB/1x",/brands/bianyuanjiedian,是
+/scenarios/daily-browsing,scenarios,"套餐单价计算器",/comparison/,是
+/scenarios/daily-browsing,scenarios,"如何看懂套餐价格",/guides/how-to-read-price,是
+/scenarios/daily-browsing,scenarios,"购买前验证清单",/guides/pre-purchase-verification,是
+/scenarios/daily-browsing,scenarios,"选型助手",/tools/selector,是
+/scenarios/daily-browsing,scenarios,"Clash 规则报错排查",/troubleshooting/clash-rule-error,是
+/scenarios/daily-browsing,scenarios,"DNS 污染与泄漏排查",/troubleshooting/dns-pollution-leak,是
+/scenarios/daily-browsing,scenarios,"边缘节点 200GB/¥168",/brands/bianyuanjiedian,是
+/scenarios/daily-browsing,scenarios,"TUN 模式",/knowledge/tun-mode,是
+/scenarios/desktop,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
+/scenarios/desktop,scenarios,"极连云",/brands/jilianyun,是
+/scenarios/desktop,scenarios,"速界",/brands/sujie,是
+/scenarios/desktop,scenarios,"光年梯",/brands/guangnianti,是
+/scenarios/desktop,scenarios,"TUN 模式完整解析",/knowledge/tun-mode,是
+/scenarios/desktop,scenarios,"Windows 场景指南",/scenarios/windows,是
+/scenarios/desktop,scenarios,"Windows 教程",/tutorials/windows-guide,是
+/scenarios/desktop,scenarios,"macOS 教程",/tutorials/macos-guide,是
+/scenarios/desktop,scenarios,"节点倍率是什么",/knowledge/node-multiplier,是
+/scenarios/desktop,scenarios,"DNS 解析与防泄漏",/knowledge/dns,是
+/scenarios/desktop,scenarios,"Netflix 指南",/scenarios/netflix,是
+/scenarios/desktop,scenarios,"购前核验指南",/guides/pre-purchase-verification,是
+/scenarios/desktop,scenarios,"节点倍率是什么",/knowledge/node-multiplier,是
+/scenarios/desktop,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
+/scenarios/desktop,scenarios,"快狸 50GB 小包",/brands/kuaili,是
+/scenarios/desktop,scenarios,"购前核验指南",/guides/pre-purchase-verification,是
+/scenarios/desktop,scenarios,"快狸 50GB 小包",/brands/kuaili,是
+/scenarios/desktop,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/desktop,scenarios,"速界",/brands/sujie,是
+/scenarios/desktop,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/desktop,scenarios,"极连云",/brands/jilianyun,是
+/scenarios/desktop,scenarios,"光年梯",/brands/guangnianti,是
+/scenarios/desktop,scenarios,"使用场景专题总览",/scenarios/,是
+/scenarios/desktop,scenarios,"Windows 场景深度适配指南",/scenarios/windows,是
+/scenarios/desktop,scenarios,"Windows 科学上网完整教程",/tutorials/windows-guide,是
+/scenarios/desktop,scenarios,"macOS 科学上网完整教程",/tutorials/macos-guide,是
+/scenarios/desktop,scenarios,"Clash Verge Rev 使用教程",/tutorials/clash-verge-rev,是
+/scenarios/desktop,scenarios,"TUN 模式是什么：虚拟网卡与混合栈解析",/knowledge/tun-mode,是
+/scenarios/desktop,scenarios,"移动端科学上网专项指南",/scenarios/mobile,是
 /scenarios/desktop,scenarios,"Clash Verge Rev",/tutorials/clash-verge-rev,是
 /scenarios/desktop,scenarios,"FlClash",/tutorials/flclash,是
-/scenarios/desktop,scenarios,"TUN 模式",/knowledge/tun-mode,是
+/scenarios/desktop,scenarios,"边缘节点 120GB/1x",/brands/bianyuanjiedian,是
+/scenarios/desktop,scenarios,"边缘节点 200GB 不限时一次性套餐 ¥168",/brands/bianyuanjiedian,是
+/scenarios/desktop,scenarios,"套餐单价计算器",/comparison/,是
+/scenarios/desktop,scenarios,"选型助手",/tools/selector,是
+/scenarios/desktop,scenarios,"购买前验证清单",/guides/pre-purchase-verification,是
 /scenarios/disney-plus,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
 /scenarios/disney-plus,scenarios,"极连云",/brands/jilianyun,是
 /scenarios/disney-plus,scenarios,"光年梯",/brands/guangnianti,是
@@ -1834,6 +1943,7 @@
 /scenarios/disney-plus,scenarios,"DNS 解析与防泄漏完整指南",/knowledge/dns,是
 /scenarios/disney-plus,scenarios,"Shadowrocket（小火箭）使用教程",/tutorials/shadowrocket,是
 /scenarios/disney-plus,scenarios,"高流量大带宽梯子排行榜",/ranking/high-traffic,是
+/scenarios/disney-plus,scenarios,"购前核验完整指南（月付实测流媒体解锁与晚高峰表现）",/guides/pre-purchase-verification,是
 /scenarios/gemini,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
 /scenarios/gemini,scenarios,"快狸（Kuaili）50GB 小包",/brands/kuaili,是
 /scenarios/gemini,scenarios,"极连云",/brands/jilianyun,是
@@ -1864,60 +1974,53 @@
 /scenarios/,scenarios,"Windows",/scenarios/windows,是
 /scenarios/,scenarios,"iPhone",/scenarios/iphone,是
 /scenarios/,scenarios,"安卓",/scenarios/android,是
+/scenarios/iphone,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
+/scenarios/iphone,scenarios,"快狸 50GB 小包",/brands/kuaili,是
+/scenarios/iphone,scenarios,"极连云",/brands/jilianyun,是
 /scenarios/iphone,scenarios,"Shadowrocket 教程",/tutorials/shadowrocket,是
 /scenarios/iphone,scenarios,"Stash 教程",/tutorials/stash,是
-/scenarios/iphone,scenarios,"iPhone 使用教程",/tutorials/iphone-guide,是
+/scenarios/iphone,scenarios,"购前核验指南",/guides/pre-purchase-verification,是
 /scenarios/iphone,scenarios,"边缘节点",/brands/bianyuanjiedian,是
-/scenarios/iphone,scenarios,"神行加速",/brands/shenxingjiasu,是
-/scenarios/iphone,scenarios,"边缘节点 200GB 不限时一次性套餐（¥168）",/brands/bianyuanjiedian,是
-/scenarios/iphone,scenarios,"选型助手",/tools/selector,是
-/scenarios/iphone,scenarios,"节点地区选择指南",/knowledge/region-selection,是
-/scenarios/iphone,scenarios,"订阅拉取失败排查",/troubleshooting/subscription-fetch-fail,是
-/scenarios/iphone,scenarios,"DNS 污染与泄漏排查",/troubleshooting/dns-pollution-leak,是
-/scenarios/iphone,scenarios,"Shadowrocket 详细教程",/tutorials/shadowrocket,是
-/scenarios/iphone,scenarios,"Stash 详细教程",/tutorials/stash,是
-/scenarios/iphone,scenarios,"Clash Verge Rev",/tutorials/clash-verge-rev,是
-/scenarios/iphone,scenarios,"FlClash",/tutorials/flclash,是
-/scenarios/iphone,scenarios,"快狸 ¥15/50GB",/brands/kuaili,是
-/scenarios/iphone,scenarios,"可信云 ¥15/60GB",/brands/kexinyun,是
-/scenarios/iphone,scenarios,"边缘节点（120GB/1x）",/brands/bianyuanjiedian,是
-/scenarios/iphone,scenarios,"神行加速",/brands/shenxingjiasu,是
-/scenarios/iphone,scenarios,"边缘节点 200GB 不限时一次性套餐（¥168）",/brands/bianyuanjiedian,是
-/scenarios/iphone,scenarios,"DNS 污染与泄漏排查",/troubleshooting/dns-pollution-leak,是
+/scenarios/iphone,scenarios,"快狸 50GB 小包",/brands/kuaili,是
+/scenarios/iphone,scenarios,"购前核验指南",/guides/pre-purchase-verification,是
+/scenarios/iphone,scenarios,"使用场景专题总览",/scenarios/,是
+/scenarios/iphone,scenarios,"iPhone 科学上网完整教程",/tutorials/iphone-guide,是
+/scenarios/iphone,scenarios,"Shadowrocket（小火箭）完整教程",/tutorials/shadowrocket,是
+/scenarios/iphone,scenarios,"Stash（iOS/macOS）完整教程",/tutorials/stash,是
+/scenarios/iphone,scenarios,"移动端（4G/5G）梯子选型与防断流",/scenarios/mobile,是
+/scenarios/iphone,scenarios,"ChatGPT 梯子推荐与排查",/scenarios/chatgpt,是
+/scenarios/iphone,scenarios,"代理订阅是什么：格式与安全规范",/knowledge/subscription-guide,是
+/scenarios/iphone,scenarios,"全节点超时排查",/troubleshooting/all-nodes-timeout,是
 /scenarios/iphone,scenarios,"速界",/brands/sujie,是
-/scenarios/iphone,scenarios,"订阅拉取失败排查",/troubleshooting/subscription-fetch-fail,是
+/scenarios/iphone,scenarios,"TLS 握手失败排查",/troubleshooting/tls-handshake-fail,是
+/scenarios/mobile,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
+/scenarios/mobile,scenarios,"极连云",/brands/jilianyun,是
+/scenarios/mobile,scenarios,"大佬云",/brands/dalaoyun,是
+/scenarios/mobile,scenarios,"快狸 50GB 小包",/brands/kuaili,是
+/scenarios/mobile,scenarios,"iPhone 完整教程",/tutorials/iphone-guide,是
+/scenarios/mobile,scenarios,"Android 完整教程",/tutorials/android-guide,是
+/scenarios/mobile,scenarios,"订阅更新失败排查",/knowledge/subscription-errors,是
 /scenarios/mobile,scenarios,"边缘节点",/brands/bianyuanjiedian,是
-/scenarios/mobile,scenarios,"神行加速",/brands/shenxingjiasu,是
-/scenarios/mobile,scenarios,"选型助手",/tools/selector,是
-/scenarios/mobile,scenarios,"Shadowrocket",/tutorials/shadowrocket,是
-/scenarios/mobile,scenarios,"Stash",/tutorials/stash,是
-/scenarios/mobile,scenarios,"iPhone 使用教程",/tutorials/iphone-guide,是
-/scenarios/mobile,scenarios,"FlClash",/tutorials/flclash,是
-/scenarios/mobile,scenarios,"Android 使用教程",/tutorials/android-guide,是
-/scenarios/mobile,scenarios,"热点正常但宽带失败排查",/troubleshooting/hotspot-ok-broadband-fail,是
-/scenarios/mobile,scenarios,"DNS 污染与泄漏",/troubleshooting/dns-pollution-leak,是
-/scenarios/mobile,scenarios,"iPhone 梯子使用指南",/tutorials/iphone-guide,是
-/scenarios/mobile,scenarios,"全节点超时排查",/troubleshooting/all-nodes-timeout,是
-/scenarios/mobile,scenarios,"Shadowrocket",/tutorials/shadowrocket,是
-/scenarios/mobile,scenarios,"Stash",/tutorials/stash,是
-/scenarios/mobile,scenarios,"iPhone 场景深度指南",/scenarios/iphone,是
-/scenarios/mobile,scenarios,"iPhone 使用教程",/tutorials/iphone-guide,是
-/scenarios/mobile,scenarios,"FlClash",/tutorials/flclash,是
-/scenarios/mobile,scenarios,"Android 场景深度指南",/scenarios/android,是
-/scenarios/mobile,scenarios,"Android 使用教程",/tutorials/android-guide,是
-/scenarios/mobile,scenarios,"订阅拉取失败排查",/troubleshooting/subscription-fetch-fail,是
-/scenarios/mobile,scenarios,"全节点超时排查",/troubleshooting/all-nodes-timeout,是
-/scenarios/mobile,scenarios,"速界",/brands/sujie,是
-/scenarios/mobile,scenarios,"神行加速",/brands/shenxingjiasu,是
+/scenarios/mobile,scenarios,"购前核验指南",/guides/pre-purchase-verification,是
+/scenarios/mobile,scenarios,"购前核验指南",/guides/pre-purchase-verification,是
 /scenarios/mobile,scenarios,"边缘节点",/brands/bianyuanjiedian,是
-/scenarios/mobile,scenarios,"边缘节点 200GB 不限时一次性套餐（¥168）",/brands/bianyuanjiedian,是
-/scenarios/mobile,scenarios,"购买前验证清单",/guides/pre-purchase-verification,是
+/scenarios/mobile,scenarios,"快狸 50GB 小包",/brands/kuaili,是
+/scenarios/mobile,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/mobile,scenarios,"极连云",/brands/jilianyun,是
+/scenarios/mobile,scenarios,"大佬云",/brands/dalaoyun,是
+/scenarios/mobile,scenarios,"使用场景专题总览",/scenarios/,是
+/scenarios/mobile,scenarios,"iPhone 科学上网完整教程",/tutorials/iphone-guide,是
+/scenarios/mobile,scenarios,"Android 科学上网完整教程",/tutorials/android-guide,是
+/scenarios/mobile,scenarios,"iPhone 场景深度使用与避坑",/scenarios/iphone,是
+/scenarios/mobile,scenarios,"Android 场景深度使用与避坑",/scenarios/android,是
+/scenarios/mobile,scenarios,"桌面端科学上网完整指南",/scenarios/desktop,是
+/scenarios/mobile,scenarios,"Hysteria2 协议原理与弱网提速",/knowledge/hysteria2,是
 /scenarios/mobile,scenarios,"Shadowrocket",/tutorials/shadowrocket,是
 /scenarios/mobile,scenarios,"Stash",/tutorials/stash,是
 /scenarios/mobile,scenarios,"FlClash",/tutorials/flclash,是
-/scenarios/mobile,scenarios,"热点正常但宽带失败排查",/troubleshooting/hotspot-ok-broadband-fail,是
-/scenarios/mobile,scenarios,"节点倍率机制",/knowledge/node-multiplier,是
-/scenarios/mobile,scenarios,"FlClash",/tutorials/flclash,是
+/scenarios/mobile,scenarios,"边缘节点 200GB 不限时一次性套餐",/brands/bianyuanjiedian,是
+/scenarios/mobile,scenarios,"Shadowsocks 协议科普",/knowledge/shadowsocks,是
+/scenarios/mobile,scenarios,"Hysteria2 协议科普",/knowledge/hysteria2,是
 /scenarios/netflix,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
 /scenarios/netflix,scenarios,"极连云",/brands/jilianyun,是
 /scenarios/netflix,scenarios,"光年梯",/brands/guangnianti,是
@@ -1932,24 +2035,33 @@
 /scenarios/netflix,scenarios,"IEPL 专线原理解析",/knowledge/iepl,是
 /scenarios/netflix,scenarios,"Stash（iOS/macOS/tvOS）使用教程",/tutorials/stash,是
 /scenarios/netflix,scenarios,"高流量大带宽梯子排行榜",/ranking/high-traffic,是
-/scenarios/overseas-work,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
-/scenarios/overseas-work,scenarios,"速界",/brands/sujie,是
+/scenarios/netflix,scenarios,"购前核验完整指南（月付实测流媒体解锁与晚高峰）",/guides/pre-purchase-verification,是
+/scenarios/overseas-work,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/overseas-work,scenarios,"极连云",/brands/jilianyun,是
+/scenarios/overseas-work,scenarios,"边缘节点 200GB 不限时一次性套餐 ¥168",/brands/bianyuanjiedian,是
 /scenarios/overseas-work,scenarios,"闪电鼠",/brands/shandianshu,是
-/scenarios/overseas-work,scenarios,"大佬云",/brands/dalaoyun,是
-/scenarios/overseas-work,scenarios,"快狸 50GB 小包",/brands/kuaili,是
+/scenarios/overseas-work,scenarios,"选型助手",/tools/selector,是
+/scenarios/overseas-work,scenarios,"Clash Verge Rev",/tutorials/clash-verge-rev,是
+/scenarios/overseas-work,scenarios,"FlClash",/tutorials/flclash,是
+/scenarios/overseas-work,scenarios,"TUN 模式",/knowledge/tun-mode,是
+/scenarios/overseas-work,scenarios,"IPLC 与 IEPL 对比",/knowledge/iplc-vs-iepl,是
+/scenarios/overseas-work,scenarios,"GitHub 与 GitLab 报错排查",/troubleshooting/github-gitlab-error,是
+/scenarios/overseas-work,scenarios,"节点地区选择指南",/knowledge/region-selection,是
+/scenarios/overseas-work,scenarios,"晚高峰网络变慢排查",/troubleshooting/peak-hour-slowdown,是
 /scenarios/overseas-work,scenarios,"边缘节点",/brands/bianyuanjiedian,是
-/scenarios/overseas-work,scenarios,"快狸",/brands/kuaili,是
-/scenarios/overseas-work,scenarios,"边缘节点",/brands/bianyuanjiedian,是
-/scenarios/overseas-work,scenarios,"快狸",/brands/kuaili,是
-/scenarios/overseas-work,scenarios,"快狸 50GB 小包",/brands/kuaili,是
-/scenarios/overseas-work,scenarios,"购前核验完整指南",/guides/pre-purchase-verification,是
-/scenarios/overseas-work,scenarios,"使用场景专题总览",/scenarios/,是
-/scenarios/overseas-work,scenarios,"AI 编程工具（Cursor / Claude Code）代理指南",/scenarios/ai-coding-tools,是
-/scenarios/overseas-work,scenarios,"桌面端科学上网完整指南",/scenarios/desktop,是
-/scenarios/overseas-work,scenarios,"Windows 科学上网完整教程",/tutorials/windows-guide,是
-/scenarios/overseas-work,scenarios,"macOS 科学上网完整教程",/tutorials/macos-guide,是
-/scenarios/overseas-work,scenarios,"IEPL 专线原理解析",/knowledge/iepl,是
-/scenarios/overseas-work,scenarios,"TUN 模式是什么：虚拟网卡与混合栈解析",/knowledge/tun-mode,是
+/scenarios/overseas-work,scenarios,"极连云",/brands/jilianyun,是
+/scenarios/overseas-work,scenarios,"闪电鼠",/brands/shandianshu,是
+/scenarios/overseas-work,scenarios,"边缘节点 200GB 不限时一次性套餐 ¥168",/brands/bianyuanjiedian,是
+/scenarios/overseas-work,scenarios,"如何判断线路稳定性",/guides/how-to-judge-stability,是
+/scenarios/overseas-work,scenarios,"购买前验证清单",/guides/pre-purchase-verification,是
+/scenarios/overseas-work,scenarios,"独享与共享节点对比",/knowledge/dedicated-vs-public,是
+/scenarios/overseas-work,scenarios,"TUN 模式",/knowledge/tun-mode,是
+/scenarios/overseas-work,scenarios,"TUN 模式",/knowledge/tun-mode,是
+/scenarios/overseas-work,scenarios,"DNS 解析与防泄漏指南",/knowledge/dns,是
+/scenarios/overseas-work,scenarios,"TUN 模式",/knowledge/tun-mode,是
+/scenarios/overseas-work,scenarios,"GitHub 与 GitLab 报错排查",/troubleshooting/github-gitlab-error,是
+/scenarios/overseas-work,scenarios,"边缘节点 200GB 不限时一次性套餐（¥168）",/brands/bianyuanjiedian,是
+/scenarios/overseas-work,scenarios,"速界",/brands/sujie,是
 /scenarios/video-entertainment,scenarios,"节点倍率机制解析",/knowledge/node-multiplier,是
 /scenarios/video-entertainment,scenarios,"套餐单价计算器",/comparison/,是
 /scenarios/video-entertainment,scenarios,"极连云 500GB/¥61",/brands/jilianyun,是
@@ -1985,6 +2097,33 @@
 /scenarios/video-entertainment,scenarios,"低延迟但网页/视频慢排查",/troubleshooting/low-ping-slow-web,是
 /scenarios/video-entertainment,scenarios,"Stash",/tutorials/stash,是
 /scenarios/video-entertainment,scenarios,"Hysteria2 协议解析",/knowledge/hysteria2,是
+/scenarios/windows,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
+/scenarios/windows,scenarios,"极连云",/brands/jilianyun,是
+/scenarios/windows,scenarios,"速界",/brands/sujie,是
+/scenarios/windows,scenarios,"光年梯",/brands/guangnianti,是
+/scenarios/windows,scenarios,"快狸 50GB 小包",/brands/kuaili,是
+/scenarios/windows,scenarios,"Clash Verge Rev 教程",/tutorials/clash-verge-rev,是
+/scenarios/windows,scenarios,"v2rayN 教程",/tutorials/v2rayn,是
+/scenarios/windows,scenarios,"AI 编程工具指南",/scenarios/ai-coding-tools,是
+/scenarios/windows,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/windows,scenarios,"速界",/brands/sujie,是
+/scenarios/windows,scenarios,"边缘节点",/brands/bianyuanjiedian,是
+/scenarios/windows,scenarios,"快狸",/brands/kuaili,是
+/scenarios/windows,scenarios,"极连云",/brands/jilianyun,是
+/scenarios/windows,scenarios,"购前核验指南",/guides/pre-purchase-verification,是
+/scenarios/windows,scenarios,"使用场景专题总览",/scenarios/,是
+/scenarios/windows,scenarios,"Windows 科学上网完整教程",/tutorials/windows-guide,是
+/scenarios/windows,scenarios,"Clash Verge Rev 使用教程",/tutorials/clash-verge-rev,是
+/scenarios/windows,scenarios,"v2rayN 使用教程",/tutorials/v2rayn,是
+/scenarios/windows,scenarios,"桌面端科学上网完整指南",/scenarios/desktop,是
+/scenarios/windows,scenarios,"TUN 模式是什么：虚拟网卡与混合栈解析",/knowledge/tun-mode,是
+/scenarios/windows,scenarios,"AI 编程工具（Cursor / Claude Code）代理指南",/scenarios/ai-coding-tools,是
+/scenarios/windows,scenarios,"Clash Verge Rev",/tutorials/clash-verge-rev,是
+/scenarios/windows,scenarios,"FlClash",/tutorials/flclash,是
+/scenarios/windows,scenarios,"边缘节点 120GB/1x",/brands/bianyuanjiedian,是
+/scenarios/windows,scenarios,"边缘节点 200GB 不限时一次性套餐 ¥168",/brands/bianyuanjiedian,是
+/scenarios/windows,scenarios,"购买前验证清单",/guides/pre-purchase-verification,是
+/scenarios/windows,scenarios,"套餐单价计算器",/comparison/,是
 /scenarios/youtube-4k,scenarios,"边缘节点（EdgeNova）",/brands/bianyuanjiedian,是
 /scenarios/youtube-4k,scenarios,"极连云",/brands/jilianyun,是
 /scenarios/youtube-4k,scenarios,"光年梯",/brands/guangnianti,是

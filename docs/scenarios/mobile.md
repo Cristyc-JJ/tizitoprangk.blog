@@ -163,3 +163,14 @@ description: 2026-2027 iPhone 与 Android 手机端科学上网场景完整指�
 - Android Developers — `VpnService` & Doze / App Standby Restrictions
 - 梯子TOP榜十二品牌公开多线 BGP 入口档案（最近核验：`2026-12-18`）
 - **最近实质更新**：2026-12-18（全面扩充至 V6.0 深度移动场景指南规范）
+
+
+## 七、移动端日常防坑自检与上下游导航
+
+在长期的移动端使用过程中，建议每两周检查一次订阅规则更新与客户端版本升级，确保分流数据库能准确识别最新上线的海外 AI 与流媒体 CDN 域名。同时，养成在切换家庭 Wi-Fi、公司宽带与 5G 基站时观察状态栏连接图标的习惯：若出现局部应用打不开但基础网页正常的现象，优先排查是否为该平台自身服务状态、账号地区政策或本地 IPv6 抢跑泄漏，切忌盲目重装客户端。
+
+**8. 手机上同时安装了多个机场的订阅配置，外出时怎么切换才不会混淆规则或漏掉流量？**
+无论是 [Shadowrocket](/tutorials/shadowrocket)、[Stash](/tutorials/stash) 还是 [FlClash](/tutorials/flclash)，同一时刻都只能激活启用一套主配置文件。建议将日常主力专线设为默认激活配置，仅在遇到突发线路维护或需要应急备用流量时，打开客户端切换勾选另一家备用配置（如 [边缘节点 200GB 不限时一次性套餐](/brands/bianyuanjiedian)），切忌在同一份配置文件里混杂多个来源不明的合并节点造成规则冲突。
+
+**9. 移动端使用代理时，应该选择 Shadowsocks、Trojan、VLESS 还是 Hysteria2 协议？**
+在正规商业专线机场下，协议本身的安全加密与可用性均有保障，用户无需过度焦虑底层协议名词（详细对比可参考 [Shadowsocks 协议科普](/knowledge/shadowsocks) 与 [Hysteria2 协议科普](/knowledge/hysteria2)）。一般而言，基于 TCP/TLS 的专线节点（如 Shadowsocks/Trojan over IPLC）在地铁、电梯切换及长时间语音通话时连接最为平稳；而 Hysteria2 在公网高丢包环境下吞吐爆发力更强，但需留意当地运营商晚高峰是否对 UDP 限速。实际使用中按自身所在城市实测体感择优固定即可。

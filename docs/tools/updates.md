@@ -1,6 +1,6 @@
 ---
 title: 全站真实更新记录与核验日志｜梯子TOP榜
-description: 记录梯子TOP榜（tiziranktop.blog）真实的新增文章、品牌资料核验、知识库扩充与工具上线记录。
+description: 记录梯子TOP榜（tizitoprangk.blog）真实的新增文章、品牌资料核验、知识库扩充与工具上线记录。
 ---
 
 # 全站更新记录与核验日志

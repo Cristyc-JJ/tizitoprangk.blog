@@ -1,7 +1,7 @@
-# 梯子TOP榜（tiziranktop.blog）最终上线前验收报告
+# 梯子TOP榜（tizitoprangk.blog）最终上线前验收报告
 
 - **项目目录**：`C:\Users\Administrator\Desktop\tizitoprangk.blog`（独立全新工程，未修改工作区已有旧博客）
-- **正式域名**：`tiziranktop.blog`
+- **正式域名**：`tizitoprangk.blog`
 - **核验日期**：`2026-12-18`
 - **当前索引模式**：`VITE_ALLOW_INDEX` 未开启（开发与本地预览阶段默认输出 `noindex, nofollow` 与 `robots.txt: Disallow: /`，正式部署上线前再开启 `VITE_ALLOW_INDEX=true` 构建发布）
 

@@ -1,6 +1,6 @@
 export const SITE_META = {
-  domain: 'tiziranktop.blog',
-  origin: 'https://tiziranktop.blog',
+  domain: 'tizitoprangk.blog',
+  origin: 'https://tizitoprangk.blog',
   brandName: '梯子TOP榜',
   tagline: '中文梯子推荐、4D 立体排行榜、品牌评测与网络知识百科门户',
   verifiedDate: '2026-12-18',

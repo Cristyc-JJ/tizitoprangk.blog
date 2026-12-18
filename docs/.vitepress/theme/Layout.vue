@@ -45,7 +45,7 @@ const { page, frontmatter } = useData();
           <Content />
 
           <div class="tizi-disclosure-bar">
-            <strong>编辑与推广披露：</strong>梯子TOP榜（tiziranktop.blog）整理公开资料与参考线索，商业推广链接均标注 <code>rel="sponsored nofollow noopener noreferrer"</code>，实际套餐价格、流量配额与协议支持请以品牌官网实时页面为准。
+            <strong>编辑与推广披露：</strong>梯子TOP榜（tizitoprangk.blog）整理公开资料与参考线索，商业推广链接均标注 <code>rel="sponsored nofollow noopener noreferrer"</code>，实际套餐价格、流量配额与协议支持请以品牌官网实时页面为准。
           </div>
         </article>
       </ThreeColumnLayout>

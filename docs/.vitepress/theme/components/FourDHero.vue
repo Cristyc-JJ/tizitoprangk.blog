@@ -87,7 +87,7 @@ onUnmounted(() => {
       <div class="lo-hero-left">
         <div class="lo-eyebrow">
           <span class="lo-pulse"></span>
-          <span>LIGHT ORBIT · 梯子TOP榜（tiziranktop.blog）</span>
+          <span>LIGHT ORBIT · 梯子TOP榜（tizitoprangk.blog）</span>
         </div>
 
         <h1 class="lo-h1">2026—2027 梯子推荐榜</h1>

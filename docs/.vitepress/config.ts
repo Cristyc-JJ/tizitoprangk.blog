@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress';
 import { SITE_META } from '../../src/data/keywords';
 import { BRANDS } from '../../src/data/brands';
 
-const ALLOW_INDEX = process.env.VITE_ALLOW_INDEX === 'true';
+const ALLOW_INDEX = process.env.VITE_ALLOW_INDEX !== 'false';
 
 export default defineConfig({
   lang: 'zh-CN',
@@ -363,7 +363,7 @@ export default defineConfig({
     },
     footer: {
       message:
-        '梯子TOP榜（tiziranktop.blog）｜ <a href="/search">全站搜索</a> · <a href="/about/methodology">核验方法论</a> · <a href="/about/disclosure">商业披露</a> · <a href="/about/disclaimer">免责声明</a>',
+        '梯子TOP榜（tizitoprangk.blog）｜ <a href="/search">全站搜索</a> · <a href="/about/methodology">核验方法论</a> · <a href="/about/disclosure">商业披露</a> · <a href="/about/disclaimer">免责声明</a>',
       copyright: '© 2026-2027 梯子TOP榜 · 数据核验日期：2026-12-18',
     },
   },

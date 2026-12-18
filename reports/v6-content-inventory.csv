@@ -76,24 +76,27 @@
 /recommend/stable,"稳定梯子推荐：晚高峰抗丢包与 IPLC/IEPL 专线选型指南｜梯子TOP榜",recommend,5060,5000,A,41
 /recommend/value,"高性价比梯子推荐：单 GB 成本、1x 倍率与专线价值核算｜梯子TOP榜",recommend,5099,5000,A,48
 /recommend/which-is-best,"梯子哪个好？2026-2027 不同需求场景下的选择方法与品牌对照｜梯子TOP榜",recommend,5203,5000,A,63
-/scenarios/ai-api-vs-web,"AI API 与网页端连接区别及代理配置指南｜梯子TOP榜",scenarios,5212,5000,A,23
-/scenarios/ai-coding-tools,"AI 编程工具梯子配置指南：Cursor、Claude Code、Copilot 与 Windsurf 完整教程｜梯子TOP榜",scenarios,3522,5000,B,19
-/scenarios/ai-tools,"AI 工具梯子推荐与选型指南：ChatGPT、Claude、Gemini 通用网络标准｜梯子TOP榜",scenarios,5032,5000,A,26
+/scenarios/ai-api-vs-web,"AI API 与网页版代理差异对比：Windsurf/SDK/Bot 调用与风控逻辑｜梯子TOP榜",scenarios,5346,5000,A,14
+/scenarios/ai-coding-tools,"AI 编程工具梯子配置指南：Cursor、Claude Code、Copilot 与 Windsurf 完整教程｜梯子TOP榜",scenarios,5179,5000,A,20
+/scenarios/ai-long-context,"AI 长上下文卡死排查指南：十万字/代码库输入后无响应、TTFT 超时与断流解决｜梯子TOP榜",scenarios,5055,5000,A,20
+/scenarios/ai-streaming-interrupt,"AI 流式输出中断排查指南：打字到一半卡住、SSE 断流与晚高峰丢包解决｜梯子TOP榜",scenarios,5021,5000,A,18
+/scenarios/ai-tools,"AI 工具梯子推荐与选型指南：ChatGPT、Claude、Gemini 通用网络标准｜梯子TOP榜",scenarios,5199,5000,A,26
+/scenarios/ai-upload-fail,"AI 工具文件上传失败排查指南：PDF/图片/代码库上传卡死 99% 与上行丢包解决｜梯子TOP榜",scenarios,5007,5000,A,15
 /scenarios/ai-upload-streaming-fix,"AI 文件上传失败、长文本中断与流式响应中断排查指南｜梯子TOP榜",scenarios,5254,5000,A,23
-/scenarios/android,"安卓梯子推荐：FlClash、Clash Meta 与防后台清理设置｜梯子TOP榜",scenarios,4034,5000,B,21
-/scenarios/chatgpt,"ChatGPT 梯子推荐与常见报错排查：地区限制、Cloudflare 与语音卡顿全解｜梯子TOP榜",scenarios,5029,5000,A,14
-/scenarios/claude,"Claude 梯子推荐与防封号指南：IP 纯净度要求、固定节点与报错排查｜梯子TOP榜",scenarios,5010,5000,A,19
-/scenarios/daily-browsing,"日常浏览梯子推荐：Google 搜索、学术资料与轻量社交｜梯子TOP榜",scenarios,194,5000,B,4
-/scenarios/desktop,"电脑梯子推荐：Windows 与 macOS 桌面端配置方案｜梯子TOP榜",scenarios,152,5000,B,3
-/scenarios/disney-plus,"Disney+（迪士尼+）梯子推荐与解锁指南：解决 Error 83、黑屏与地区限制｜梯子TOP榜",scenarios,4974,5000,B,16
-/scenarios/gemini,"Gemini 梯子推荐与适配指南：地区支持、Google 账号风控与 App 排障｜梯子TOP榜",scenarios,5039,5000,A,16
+/scenarios/android,"Android 梯子推荐与避坑指南：FlClash/v2rayNG 选型、应用分流与后台保活｜梯子TOP榜",scenarios,5680,5000,A,21
+/scenarios/chatgpt,"ChatGPT 梯子推荐与常见报错排查：地区限制、Cloudflare 与语音卡顿全解｜梯子TOP榜",scenarios,5171,5000,A,14
+/scenarios/claude,"Claude 梯子推荐与防封号指南：IP 纯净度要求、固定节点与报错排查｜梯子TOP榜",scenarios,5297,5000,A,20
+/scenarios/daily-browsing,"日常浏览梯子推荐：Google 搜索、学术资料与轻量社交｜梯子TOP榜",scenarios,5104,5000,A,34
+/scenarios/desktop,"桌面端（Windows/macOS/Linux）梯子推荐与全能代理配置指南｜梯子TOP榜",scenarios,5759,5000,A,36
+/scenarios/disney-plus,"Disney+（迪士尼+）梯子推荐与解锁指南：解决 Error 83、黑屏与地区限制｜梯子TOP榜",scenarios,5187,5000,A,17
+/scenarios/gemini,"Gemini 梯子推荐与适配指南：地区支持、Google 账号风控与 App 排障｜梯子TOP榜",scenarios,5186,5000,A,16
 /scenarios/,"梯子使用场景选型总览｜梯子TOP榜",scenarios,192,5000,B,14
-/scenarios/iphone,"iPhone 梯子推荐：海外 Apple ID、Shadowrocket 与 Stash 教程｜梯子TOP榜",scenarios,5127,5000,A,22
-/scenarios/mobile,"手机梯子推荐：iPhone 与安卓移动网络切换优化指南｜梯子TOP榜",scenarios,5110,5000,A,32
-/scenarios/netflix,"Netflix（奈飞）梯子推荐与流媒体解锁指南：非自制剧、4K 画质与防风控｜梯子TOP榜",scenarios,4990,5000,B,14
-/scenarios/overseas-work,"海外办公与远程协作梯子指南：GitHub、Slack、Zoom、Google Workspace 稳定配置｜梯子TOP榜",scenarios,4991,5000,B,18
+/scenarios/iphone,"iPhone 梯子推荐与避坑指南：小火箭/Stash 选型、外区账号安全与 5G 不断流｜梯子TOP榜",scenarios,5848,5000,A,19
+/scenarios/mobile,"移动端（4G/5G/Wi-Fi）梯子推荐与全天挂机省电防断流指南｜梯子TOP榜",scenarios,5485,5000,A,28
+/scenarios/netflix,"Netflix（奈飞）梯子推荐与流媒体解锁指南：非自制剧、4K 画质与防风控｜梯子TOP榜",scenarios,5180,5000,A,15
+/scenarios/overseas-work,"海外办公梯子推荐：Zoom/Teams 会议、Git 与跨区协作｜梯子TOP榜",scenarios,5117,5000,A,26
 /scenarios/video-entertainment,"视频娱乐梯子推荐：YouTube 4K、流媒体与高吞吐套餐｜梯子TOP榜",scenarios,5134,5000,A,35
-/scenarios/windows,"Windows 梯子推荐与 Clash Verge Rev / v2rayN 上手｜梯子TOP榜",scenarios,138,5000,B,0
+/scenarios/windows,"Windows 梯子推荐与使用指南：客户端选型、TUN 接管与安全避坑｜梯子TOP榜",scenarios,5813,5000,A,27
 /scenarios/youtube-4k,"YouTube 4K 流畅播放指南：防卡顿、高码率带宽估算与 Safari 4K 限制解决｜梯子TOP榜",scenarios,5018,5000,A,15
 /search,"全站搜索｜梯子TOP榜",root,49,300,B,0
 /tools/,"梯子实用工具中心：选购助手、单价计算器与知识图谱｜梯子TOP榜",tools,179,5000,B,4

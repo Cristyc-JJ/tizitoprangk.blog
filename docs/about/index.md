@@ -1,9 +1,9 @@
 ---
 title: 关于梯子TOP榜与编辑核验规范｜梯子TOP榜
-description: 了解梯子TOP榜（tiziranktop.blog）的资料核验方法论、商业推广披露原则与免责声明。
+description: 了解梯子TOP榜（tizitoprangk.blog）的资料核验方法论、商业推广披露原则与免责声明。
 ---
 
-# 关于梯子TOP榜（tiziranktop.blog）
+# 关于梯子TOP榜（tizitoprangk.blog）
 
 梯子TOP榜致力于构建透明、可核验的中文梯子品牌资料库、4D 立体排行榜与网络技术知识百科。你可以查阅以下核心治理文档：
 

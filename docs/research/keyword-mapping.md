@@ -1,4 +1,4 @@
-# 梯子TOP榜（tiziranktop.blog）关键词与 URL 映射表（keyword-mapping）
+# 梯子TOP榜（tizitoprangk.blog）关键词与 URL 映射表（keyword-mapping）
 
 > 原则：一个核心搜索意图对应一个主要 Canonical URL，杜绝同站关键词内耗与重复模板页。
 
