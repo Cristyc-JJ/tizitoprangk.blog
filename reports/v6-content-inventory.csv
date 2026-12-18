@@ -1,0 +1,130 @@
+﻿URL,标题,分类,有效汉字数,目标字数,质量分级,内链数
+/about/disclaimer,"免责声明｜梯子TOP榜",about,158,300,B,0
+/about/disclosure,"商业推广与联盟披露｜梯子TOP榜",about,135,300,B,0
+/about/,"关于梯子TOP榜与编辑核验规范｜梯子TOP榜",about,135,300,B,3
+/about/methodology,"资料核验方法论｜梯子TOP榜",about,228,300,B,0
+/brands/bianyuanjiedian,"边缘节点（EdgeNova）深度评测与品牌全档案（2026-2027）｜梯子TOP榜",brands,6392,5000,A,41
+/brands/dalaoyun,"大佬云（Dalaoyun）深度评测与品牌档案（2026-2027）｜梯子TOP榜",brands,5139,5000,A,28
+/brands/guangnianti,"光年梯（Lightyear）深度评测与品牌档案（2026-2027）｜梯子TOP榜",brands,5339,5000,A,17
+/brands/huanqiuti,"环球梯（Huanqiuti）深度评测与品牌档案（2026-2027）｜梯子TOP榜",brands,5334,5000,A,23
+/brands/,"十二家梯子品牌资料库与深度评测总览｜梯子TOP榜",brands,87,5000,B,0
+/brands/jilianyun,"极连云（JilianCloud）深度评测与品牌档案（2026-2027）｜梯子TOP榜",brands,5216,5000,A,10
+/brands/kexinyun,"可信云（KexinCloud）深度评测与品牌档案（2026-2027）｜梯子TOP榜",brands,5214,5000,A,32
+/brands/kuaili,"快狸（KuaiLi）深度评测与品牌档案（2026-2027）｜梯子TOP榜",brands,5285,5000,A,21
+/brands/liulianyun,"榴莲云（Liulianyun）深度评测与品牌档案（2026-2027）｜梯子TOP榜",brands,5147,5000,A,21
+/brands/shandianshu,"闪电鼠（Shandianshu）深度评测与品牌档案（2026-2027）｜梯子TOP榜",brands,5468,5000,A,28
+/brands/shenxingjiasu,"神行加速（Shenxing）深度评测与品牌档案（2026-2027）｜梯子TOP榜",brands,5401,5000,A,17
+/brands/sujie,"速界（SpeedWorld）深度评测与品牌档案（2026-2027）｜梯子TOP榜",brands,5202,5000,A,15
+/brands/yunjiexian,"云界线（Yunjiexian）深度评测与品牌档案（2026-2027）｜梯子TOP榜",brands,5204,5000,A,28
+/comparison/,"梯子套餐价格对比与流量单价计算器｜梯子TOP榜",comparison,75,300,B,0
+/faq/,"梯子常见问题 FAQ（159 题完整检索库）｜梯子TOP榜",faq,64,300,B,0
+/guides/how-to-choose,"梯子怎么选？2026-2027 理性决策五步法与避坑全书｜梯子TOP榜",guides,5312,5000,A,50
+/guides/how-to-judge-routes,"如何看懂梯子线路架构？IPLC、IEPL、BGP 中转与公网直连深度图解｜梯子TOP榜",guides,5481,5000,A,39
+/guides/how-to-judge-stability,"如何判断梯子稳定性？延迟抖动、丢包率、BGP 冗余与晚高峰实测法｜梯子TOP榜",guides,5467,5000,A,14
+/guides/how-to-read-price,"如何看懂梯子价格与倍率？单 GB 成本、周期折扣与隐性扣流全拆解｜梯子TOP榜",guides,5454,5000,A,42
+/guides/,"梯子指南总览：从入门概念到购买前核实｜梯子TOP榜",guides,124,5000,B,8
+/guides/monthly-vs-annual,"月付梯子和年付梯子如何选择？资金风险、折扣核算与不限时包替代方案｜梯子TOP榜",guides,5022,5000,A,25
+/guides/paid-vs-free,"免费梯子和付费梯子有什么区别？隐私风险、账号风控与真实成本对比｜梯子TOP榜",guides,5465,5000,A,20
+/guides/pre-purchase-verification,"梯子购买前核验清单：10 项必查指标与防跑路、防踩坑自检表｜梯子TOP榜",guides,5356,5000,A,35
+/guides/tizi-vs-airport,"梯子和机场有什么区别？传统 VPN 与订阅制代理对比｜梯子TOP榜",guides,6233,5000,A,45
+/guides/what-is-tizi,"梯子是什么？跨境网络代理的基本原理科普｜梯子TOP榜",guides,5998,5000,A,38
+/guides/which-is-better,"梯子哪个好？2026-2027 十二家主流专线品牌横向对比与选型结论｜梯子TOP榜",guides,5050,5000,A,58
+/,"2026—2027 梯子推荐榜｜梯子TOP榜（tiziranktop.blog）",root,0,300,B,0
+/knowledge/bgp,"BGP 中转是什么？为什么三网用户需要多线 BGP 入口｜梯子TOP榜",knowledge,5394,5000,A,23
+/knowledge/cn2-gia,"CN2 GIA 线路是什么？与 IPLC 专线及三网 BGP 相比如何选｜梯子TOP榜",knowledge,5269,5000,A,26
+/knowledge/cross-border-path,"跨境网络路径如何影响实际访问体验？四段链路、海缆路由与端到端优化｜梯子TOP榜",knowledge,5306,5000,A,30
+/knowledge/dedicated-vs-public,"专线、中转和普通公网有什么区别？底层传输、成本与体验全景对比｜梯子TOP榜",knowledge,5275,5000,A,32
+/knowledge/dns,"DNS 解析与防泄漏完整指南：污染原理、Fake-IP 与 DoH 配置｜梯子TOP榜",knowledge,5474,5000,A,9
+/knowledge/hysteria2,"Hysteria2 协议原理与拥塞控制解析：弱网提速利器与运营商 QoS 边界｜梯子TOP榜",knowledge,5899,5000,A,18
+/knowledge/iepl,"IEPL专线原理完整解析：网络结构、传输方式与使用场景｜梯子TOP榜",knowledge,5330,5000,A,34
+/knowledge/,"网络知识百科总览：专线、协议、倍率与分流原理｜梯子TOP榜",knowledge,164,5000,B,16
+/knowledge/ip-types,"住宅IP、机房IP和原生IP有什么区别？AI风控与流媒体解锁底层逻辑｜梯子TOP榜",knowledge,5304,5000,A,18
+/knowledge/iplc-vs-iepl,"IPLC 与 IEPL 有什么区别？底层原理、晚高峰表现与选购决策｜梯子TOP榜",knowledge,5299,5000,A,31
+/knowledge/iplc,"IPLC专线是什么？工作原理、网络路径与选购注意事项｜梯子TOP榜",knowledge,5552,5000,A,30
+/knowledge/node-multiplier,"节点倍率是什么？1x/2x/5x 流量计算逻辑与低价套餐避坑指南｜梯子TOP榜",knowledge,5234,5000,A,18
+/knowledge/peak-congestion,"网络晚高峰为什么会拥堵？国际出口瓶颈、QoS 限速与专线抗堵原理｜梯子TOP榜",knowledge,5279,5000,A,25
+/knowledge/proxy-subscription,"代理订阅是什么？格式规范、User-Agent 识别与更新失败全链路排查｜梯子TOP榜",knowledge,5452,5000,A,19
+/knowledge/region-selection,"香港、日本、新加坡、美国节点如何选择？延迟、AI 风控与流媒体全解析｜梯子TOP榜",knowledge,5259,5000,A,22
+/knowledge/route-quality,"线路质量如何判断？延迟、丢包、抖动、吞吐与晚高峰实测方法｜梯子TOP榜",knowledge,5289,5000,A,21
+/knowledge/routing-modes,"规则模式、全局模式与直连模式区别：原理、流量消耗与适用场景｜梯子TOP榜",knowledge,5023,5000,A,9
+/knowledge/routing-rules,"分流规则原理与写法指南：规则/全局/直连模式、Rule-Provider 与匹配顺序｜梯子TOP榜",knowledge,5654,5000,A,14
+/knowledge/shadowsocks,"Shadowsocks（SS）协议是什么？AEAD 与 2022 新规范演进解析｜梯子TOP榜",knowledge,5636,5000,A,20
+/knowledge/subscription-errors,"订阅更新失败的原因与排查指南：超时、403、YAML 报错全解｜梯子TOP榜",knowledge,5085,5000,A,10
+/knowledge/subscription-guide,"代理订阅是什么？URL 格式、YAML/Base64 编码与安全使用规范｜梯子TOP榜",knowledge,5145,5000,A,14
+/knowledge/transit-routes,"中转线路是什么？工作机制、常见类型与避坑指南｜梯子TOP榜",knowledge,5306,5000,A,26
+/knowledge/trojan,"Trojan 协议是什么？TLS 伪装原理、回落机制与适用场景｜梯子TOP榜",knowledge,5894,5000,A,20
+/knowledge/tuic,"TUIC 协议原理与 QUIC 多路复用解析：BBR 拥塞控制、0-RTT 与 UDP 转发｜梯子TOP榜",knowledge,5387,5000,A,15
+/knowledge/tun-mode,"TUN 模式是什么？虚拟网卡接管、Mixed 混合栈与路由防环路解析｜梯子TOP榜",knowledge,5463,5000,A,15
+/knowledge/vless,"VLESS 协议是什么？XTLS-Vision 与 Reality 抗审查原理解析｜梯子TOP榜",knowledge,5416,5000,A,18
+/knowledge/what-is-node,"机场节点是什么？组成结构、命名规则与科学选节点指南｜梯子TOP榜",knowledge,5352,5000,A,26
+/ranking/annual,"年付梯子排行榜：长期折算月均成本对比｜梯子TOP榜",ranking,152,5000,B,0
+/ranking/completeness,"品牌资料完整度对比：透明度与待核验项清单｜梯子TOP榜",ranking,268,5000,B,6
+/ranking/cost-performance,"套餐性价比排行：单 GB 标称成本核算与计算器｜梯子TOP榜",ranking,167,5000,B,3
+/ranking/dedicated,"专线梯子排行榜：IPLC 与 IEPL 专线品牌汇总｜梯子TOP榜",ranking,135,5000,B,0
+/ranking/high-traffic,"大流量梯子排行榜：500GB–1.2TB 重度影音与团队档对比｜梯子TOP榜",ranking,170,5000,B,0
+/ranking/,"2026-2027 梯子综合推荐排行榜｜梯子TOP榜",ranking,209,5000,B,3
+/ranking/low-price,"低价梯子排行榜：¥15–¥20 入门套餐横向对比｜梯子TOP榜",ranking,125,5000,B,0
+/ranking/monthly,"月付梯子排行榜：支持按月付费降低试错成本｜梯子TOP榜",ranking,161,5000,B,0
+/recommend/2026,"2026 梯子推荐指南：主流专线架构与品牌选型｜梯子TOP榜",recommend,5893,5000,A,41
+/recommend/2027,"2027 梯子推荐前瞻：1x 倍率透明计费与现代协议选型｜梯子TOP榜",recommend,5076,5000,A,37
+/recommend/beginner,"新手梯子推荐：零基础小白买前必看与一键上手指南｜梯子TOP榜",recommend,5110,5000,A,35
+/recommend/cheap,"便宜梯子推荐：低预算月付、百元内年付与单 GB 成本拆解｜梯子TOP榜",recommend,5066,5000,A,51
+/recommend/dedicated,"专线梯子推荐：IPLC 与 IEPL 物理专线架构、BGP 入口与品牌评测｜梯子TOP榜",recommend,5103,5000,A,39
+/recommend/high-speed,"高速梯子推荐：高吞吐专线、4K/8K 流媒体与大文件传输选型｜梯子TOP榜",recommend,5337,5000,A,31
+/recommend/,"梯子推荐总览（2026-2027）｜梯子TOP榜",recommend,286,5000,B,12
+/recommend/latest,"最新梯子推荐（2026年12月核验更新）：全站品牌动态与可用性追踪｜梯子TOP榜",recommend,5020,5000,A,40
+/recommend/stable,"稳定梯子推荐：晚高峰抗丢包与 IPLC/IEPL 专线选型指南｜梯子TOP榜",recommend,5060,5000,A,41
+/recommend/value,"高性价比梯子推荐：单 GB 成本、1x 倍率与专线价值核算｜梯子TOP榜",recommend,5099,5000,A,48
+/recommend/which-is-best,"梯子哪个好？2026-2027 不同需求场景下的选择方法与品牌对照｜梯子TOP榜",recommend,5203,5000,A,63
+/scenarios/ai-api-vs-web,"AI API 与网页端连接区别及代理配置指南｜梯子TOP榜",scenarios,5212,5000,A,23
+/scenarios/ai-coding-tools,"AI 编程工具梯子配置指南：Cursor、Claude Code、Copilot 与 Windsurf 完整教程｜梯子TOP榜",scenarios,3522,5000,B,19
+/scenarios/ai-tools,"AI 工具梯子推荐与选型指南：ChatGPT、Claude、Gemini 通用网络标准｜梯子TOP榜",scenarios,5032,5000,A,26
+/scenarios/ai-upload-streaming-fix,"AI 文件上传失败、长文本中断与流式响应中断排查指南｜梯子TOP榜",scenarios,5254,5000,A,23
+/scenarios/android,"安卓梯子推荐：FlClash、Clash Meta 与防后台清理设置｜梯子TOP榜",scenarios,4034,5000,B,21
+/scenarios/chatgpt,"ChatGPT 梯子推荐与常见报错排查：地区限制、Cloudflare 与语音卡顿全解｜梯子TOP榜",scenarios,5029,5000,A,14
+/scenarios/claude,"Claude 梯子推荐与防封号指南：IP 纯净度要求、固定节点与报错排查｜梯子TOP榜",scenarios,5010,5000,A,19
+/scenarios/daily-browsing,"日常浏览梯子推荐：Google 搜索、学术资料与轻量社交｜梯子TOP榜",scenarios,194,5000,B,4
+/scenarios/desktop,"电脑梯子推荐：Windows 与 macOS 桌面端配置方案｜梯子TOP榜",scenarios,152,5000,B,3
+/scenarios/disney-plus,"Disney+（迪士尼+）梯子推荐与解锁指南：解决 Error 83、黑屏与地区限制｜梯子TOP榜",scenarios,4974,5000,B,16
+/scenarios/gemini,"Gemini 梯子推荐与适配指南：地区支持、Google 账号风控与 App 排障｜梯子TOP榜",scenarios,5039,5000,A,16
+/scenarios/,"梯子使用场景选型总览｜梯子TOP榜",scenarios,192,5000,B,14
+/scenarios/iphone,"iPhone 梯子推荐：海外 Apple ID、Shadowrocket 与 Stash 教程｜梯子TOP榜",scenarios,5127,5000,A,22
+/scenarios/mobile,"手机梯子推荐：iPhone 与安卓移动网络切换优化指南｜梯子TOP榜",scenarios,5110,5000,A,32
+/scenarios/netflix,"Netflix（奈飞）梯子推荐与流媒体解锁指南：非自制剧、4K 画质与防风控｜梯子TOP榜",scenarios,4990,5000,B,14
+/scenarios/overseas-work,"海外办公与远程协作梯子指南：GitHub、Slack、Zoom、Google Workspace 稳定配置｜梯子TOP榜",scenarios,4991,5000,B,18
+/scenarios/video-entertainment,"视频娱乐梯子推荐：YouTube 4K、流媒体与高吞吐套餐｜梯子TOP榜",scenarios,5134,5000,A,35
+/scenarios/windows,"Windows 梯子推荐与 Clash Verge Rev / v2rayN 上手｜梯子TOP榜",scenarios,138,5000,B,0
+/scenarios/youtube-4k,"YouTube 4K 流畅播放指南：防卡顿、高码率带宽估算与 Safari 4K 限制解决｜梯子TOP榜",scenarios,5018,5000,A,15
+/search,"全站搜索｜梯子TOP榜",root,49,300,B,0
+/tools/,"梯子实用工具中心：选购助手、单价计算器与知识图谱｜梯子TOP榜",tools,179,5000,B,4
+/tools/knowledge-graph,"网络知识图谱：从 DNS 解析到故障诊断全链路｜梯子TOP榜",tools,185,5000,B,8
+/tools/selector,"梯子选购助手：按预算、流量、设备与 AI 需求筛选｜梯子TOP榜",tools,208,5000,B,2
+/tools/updates,"全站真实更新记录与核验日志｜梯子TOP榜",tools,220,5000,B,0
+/troubleshooting/ai-web-ok-api-fail,"AI 网页能够打开但 API 无法连接怎么办：环境变量、域名分流与风控排查｜梯子TOP榜",troubleshooting,5388,5000,A,11
+/troubleshooting/all-nodes-timeout,"所有节点超时怎么办：系统时钟、订阅失效与全链路阻断排查｜梯子TOP榜",troubleshooting,5094,5000,A,30
+/troubleshooting/clash-rule-error,"Clash 规则异常怎么排查：分流失效、优先级冲突与GeoIP缺失修复｜梯子TOP榜",troubleshooting,5113,5000,A,15
+/troubleshooting/connected-no-internet,"节点连接成功但网页打不开怎么办：系统代理、规则与环回排查｜梯子TOP榜",troubleshooting,5011,5000,A,17
+/troubleshooting/dns-pollution-leak,"DNS 污染与 DNS 泄漏排查：原理区分、检测方法与防泄漏配置｜梯子TOP榜",troubleshooting,5008,5000,A,12
+/troubleshooting/dns-resolution-fail,"DNS 解析失败怎么解决：NXDOMAIN、SERVFAIL 与上游加密 DNS 排查｜梯子TOP榜",troubleshooting,5387,5000,A,14
+/troubleshooting/github-gitlab-error,"GitHub 和 GitLab 访问异常怎么解决：Git克隆超时、SSH 22端口阻断与443复用｜梯子TOP榜",troubleshooting,5418,5000,A,10
+/troubleshooting/hotspot-ok-broadband-fail,"手机热点可以使用但家庭宽带无法连接怎么办：光猫、IPv6与宽带限制排查｜梯子TOP榜",troubleshooting,5077,5000,A,19
+/troubleshooting/,"网络故障诊断中心总览：代理排障方法论与全场景索引｜梯子TOP榜",troubleshooting,5023,5000,A,38
+/troubleshooting/low-ping-slow-web,"网页打开很慢但延迟很低怎么办：带宽瓶颈、MTU黑洞与BBR拥塞排查｜梯子TOP榜",troubleshooting,5214,5000,A,20
+/troubleshooting/peak-hour-slowdown,"晚高峰速度下降怎么办：国际出口拥塞、QoS限速与专线协议调优｜梯子TOP榜",troubleshooting,5595,5000,A,16
+/troubleshooting/subscription-fetch-fail,"订阅更新失败怎么办：SSL证书、UA拦截、域名污染与格式报错排查｜梯子TOP榜",troubleshooting,5200,5000,A,16
+/troubleshooting/tcp-connection-error,"TCP 连接异常排查：connection reset、broken pipe 与断流根治｜梯子TOP榜",troubleshooting,5430,5000,A,18
+/troubleshooting/tls-handshake-fail,"TLS 握手失败怎么解决：证书错误、SNI 阻断与 Reality 校验排查｜梯子TOP榜",troubleshooting,5410,5000,A,22
+/troubleshooting/tun-mode-error,"TUN 模式异常怎么解决：虚拟网卡断网、驱动冲突与路由死循环排查｜梯子TOP榜",troubleshooting,5083,5000,A,11
+/troubleshooting/video-playback-fail,"视频无法播放怎么办：流媒体解锁、CDN调度与IPv6泄漏排查｜梯子TOP榜",troubleshooting,5123,5000,A,9
+/tutorials/android-guide,"Android 科学上网完整教程：客户端选型、按应用分流与后台保活｜梯子TOP榜",tutorials,5023,5000,A,15
+/tutorials/clash-verge-rev,"Clash Verge Rev 使用教程：安装、导入订阅与 TUN 模式完整指南｜梯子TOP榜",tutorials,5104,5000,A,23
+/tutorials/flclash,"FlClash 使用教程：全平台开源 Flutter 客户端配置与分流指南｜梯子TOP榜",tutorials,5012,5000,A,20
+/tutorials/,"客户端教程总览：全平台开源代理工具配置指南｜梯子TOP榜",tutorials,136,5000,B,7
+/tutorials/iphone-guide,"iPhone 科学上网完整教程：外区账号、客户端选型与省电防断流｜梯子TOP榜",tutorials,5052,5000,A,21
+/tutorials/macos-guide,"macOS 科学上网完整教程：M 系列芯片适配、客户端选型与终端代理｜梯子TOP榜",tutorials,5028,5000,A,17
+/tutorials/mihomo,"Mihomo（原 Clash.Meta）内核教程：配置结构、Sniffer 与进阶分流｜梯子TOP榜",tutorials,5066,5000,A,16
+/tutorials/shadowrocket,"Shadowrocket（小火箭）完整使用教程：下载、订阅导入与分流规则｜梯子TOP榜",tutorials,5096,5000,A,20
+/tutorials/sing-box,"sing-box 完整配置教程：通用内核架构、TUN 虚拟网卡与客户端生态｜梯子TOP榜",tutorials,5027,5000,A,14
+/tutorials/stash,"Stash 使用教程：iOS 与 macOS 原生 Clash 内核配置指南｜梯子TOP榜",tutorials,5062,5000,A,19
+/tutorials/v2rayn,"v2rayN 使用教程：安装、多内核切换与 TUN 路由完整指南｜梯子TOP榜",tutorials,5021,5000,A,14
+/tutorials/windows-guide,"Windows 科学上网完整教程：客户端选型、TUN 接管与防泄漏配置｜梯子TOP榜",tutorials,5001,5000,A,24

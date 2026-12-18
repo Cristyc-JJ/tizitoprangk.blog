@@ -1,0 +1,210 @@
+@import './tokens.css';
+
+html,
+body {
+  background-color: var(--lo-bg-pearl);
+  color: var(--lo-text-main);
+  overflow-x: clip;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Header glassmorphism */
+.VPNavBar {
+  background: rgba(247, 247, 245, 0.92) !important;
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--lo-border) !important;
+}
+
+.VPNavBar .title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--lo-text-main);
+}
+
+/* Disable VitePress default left/right sidebars since V5 ThreeColumnLayout manages them uniformly */
+.VPSidebar,
+.VPDocAside,
+.VPLocalNav {
+  display: none !important;
+}
+
+.VPContent.has-sidebar {
+  padding-left: 0 !important;
+}
+
+.VPDoc {
+  padding: 0 !important;
+}
+
+.VPDoc .container,
+.VPDoc .content,
+.VPDoc .content-container {
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Chinese Article Typography V5 */
+.vp-doc {
+  font-size: 16px;
+  line-height: 1.82;
+  color: var(--lo-text-body);
+}
+
+.vp-doc h1 {
+  font-size: clamp(1.65rem, 2.6vw, 2.15rem);
+  font-weight: 900;
+  line-height: 1.28;
+  color: var(--lo-text-main);
+  margin: 0 0 18px;
+  letter-spacing: -0.02em;
+}
+
+.vp-doc h2 {
+  font-size: 1.38rem;
+  font-weight: 800;
+  color: var(--lo-text-main);
+  margin: 34px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--lo-border);
+}
+
+.vp-doc h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--lo-text-main);
+  margin: 24px 0 10px;
+}
+
+.vp-doc p {
+  margin: 0 0 16px;
+}
+
+.vp-doc blockquote {
+  background: var(--lo-bg-glacier);
+  border-left: 4px solid var(--lo-primary);
+  border-radius: 0 var(--lo-radius-md) var(--lo-radius-md) 0;
+  padding: 12px 18px;
+  margin: 18px 0;
+  color: var(--lo-text-body);
+}
+
+.vp-doc pre {
+  overflow-x: auto;
+  border-radius: var(--lo-radius-md);
+}
+
+/* Unified Responsive Markdown Tables (prevents narrow vertical Chinese wrapping) */
+.vp-doc table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-collapse: collapse;
+  background: var(--lo-bg-card);
+  border: 1px solid var(--lo-border);
+  border-radius: var(--lo-radius-md);
+  margin: 18px 0;
+}
+
+.vp-doc th {
+  background: var(--lo-bg-glacier);
+  color: var(--lo-text-main);
+  font-weight: 700;
+  white-space: nowrap;
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--lo-border-strong);
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.vp-doc td {
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--lo-border);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  vertical-align: middle;
+  min-width: 100px;
+}
+
+.vp-doc tr:last-child td {
+  border-bottom: none;
+}
+
+img {
+  writing-mode: horizontal-tb !important;
+  max-width: 100%;
+}
+
+.tizi-disclosure-bar {
+  background: linear-gradient(90deg, var(--lo-primary-soft), var(--lo-ice-soft));
+  border: 1px solid rgba(109, 40, 217, 0.16);
+  border-radius: var(--lo-radius-md);
+  padding: 12px 16px;
+  font-size: 0.87rem;
+  color: var(--lo-text-body);
+  margin: 16px 0;
+  line-height: 1.65;
+}
+
+/* Unified CTA Buttons */
+.tizi-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: var(--lo-radius-sm);
+  font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-decoration: none !important;
+  transition: transform var(--lo-dur-fast) ease, box-shadow var(--lo-dur-fast) ease, background-color var(--lo-dur-fast) ease;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.tizi-cta-primary {
+  background: var(--lo-primary);
+  color: #FFFFFF !important;
+  box-shadow: 0 6px 18px rgba(109, 40, 217, 0.24);
+}
+
+.tizi-cta-primary:hover {
+  background: var(--lo-primary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(109, 40, 217, 0.3);
+}
+
+.tizi-cta-gold {
+  background: var(--lo-grad-primary);
+  color: #FFFFFF !important;
+  box-shadow: 0 8px 22px rgba(109, 40, 217, 0.26);
+}
+
+.tizi-cta-gold:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(14, 165, 233, 0.3);
+}
+
+.tizi-cta-outline {
+  background: #FFFFFF;
+  color: var(--lo-text-main) !important;
+  border-color: var(--lo-border-strong);
+}
+
+.tizi-cta-outline:hover {
+  border-color: var(--lo-primary);
+  color: var(--lo-primary) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

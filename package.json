@@ -1,0 +1,22 @@
+{
+  "name": "tiziranktop-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "梯子TOP榜（tiziranktop.blog）— 中文梯子推荐、4D立体排行榜、品牌评测与网络知识百科门户",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs && node scripts/post-build.mjs && npx pagefind --site docs/.vitepress/dist --output-subdir pagefind",
+    "preview": "vitepress preview docs",
+    "check": "tsc --noEmit",
+    "audit": "node scripts/audit-all.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "typescript": "^5.7.2",
+    "vitepress": "^1.6.3"
+  }
+}
