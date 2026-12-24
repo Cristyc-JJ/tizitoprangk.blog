@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const HOST = 'tizitoprangk.blog';
-const KEY = '1f370de92b4c4e2ca2537a681a566243';
+const KEY = '7b962148bc0848a09e37e978f1e8154b';
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 
 async function main() {
