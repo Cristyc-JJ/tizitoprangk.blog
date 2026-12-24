@@ -12,6 +12,7 @@ export interface BrandRecord {
   positioning: string;
   officialSourceNote: string;
   affiliateUrl: string;
+  affiliateUrls?: string[];
   startingPriceDisplay: string;
   monthlyPriceNum: number | null;
   annualPriceDisplay: string;
@@ -37,6 +38,12 @@ export interface BrandRecord {
   suitableFor: string[];
 }
 
+export const EDGENOVA_AFFILIATE_URLS = [
+  'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+  'https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9',
+  'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9',
+];
+
 export const BRANDS: BrandRecord[] = [
   {
     order: 1,
@@ -49,7 +56,8 @@ export const BRANDS: BrandRecord[] = [
     summary: '本站唯一重点主推品牌。资料显示采用全线 IPLC 专线与统一 1x 倍率，兼顾月付、限时年付及不限时流量包三种计费形态。',
     positioning: '全线 IPLC 专线 · 多计费形态主力梯子',
     officialSourceNote: '推广入口指向官方注册页，套餐线索交叉核对自公开品牌库（以官网实时结算为准）',
-    affiliateUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    affiliateUrl: EDGENOVA_AFFILIATE_URLS[2],
+    affiliateUrls: EDGENOVA_AFFILIATE_URLS,
     startingPriceDisplay: '¥22/月起（线索8折 ¥17.6）| 年付 ¥89起 | 200GB一次性 ¥168',
     monthlyPriceNum: 22,
     annualPriceDisplay: '¥89/年起（限时年付档，具体流量以官网为准）',

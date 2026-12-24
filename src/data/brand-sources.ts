@@ -20,7 +20,7 @@ export const BRAND_SOURCES: Record<string, BrandSourceRecord> = {
     sources: [
       { name: '墙外机场品牌库', url: 'https://fanqiangjichang.cc/brands/bianyuanjiedian/', role: '参考品牌资料库' },
       { name: '机场SSR专题参考', url: 'https://jichangssr.vip/articles/edgenova-deep-review/', role: '参考品牌资料库' },
-      { name: '边缘节点官方推广入口', url: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9', role: '官方推广入口' },
+      { name: '边缘节点官方推广入口（多线路随机分流）', url: 'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9', role: '官方推广入口' },
     ],
     verificationNote: '价格、套餐与优惠码源自参考资料线索交叉核对，实际结算以官网实时页面为准；未公开独立实测数据标注为“资料待核验”。',
   },

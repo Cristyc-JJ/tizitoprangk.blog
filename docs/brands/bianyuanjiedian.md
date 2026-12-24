@@ -157,7 +157,7 @@ description: 边缘节点（EdgeNova）完整品牌档案：全线 IPLC 专线�
 ## 九、边缘节点专属深度常见问题（10 问）
 
 ### 1. 边缘节点的官方注册入口网址是哪个？
-本站收录的边缘节点唯一官方推广注册入口为：<a href="https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="sponsored nofollow noopener noreferrer">前往边缘节点官方注册入口</a>。建议复制或在系统自带浏览器（Chrome、Safari、Edge）中直接打开，避免被社交软件内置浏览器拦截。
+本站收录的边缘节点官方推广注册入口（点击后在 3 条官方线路间随机分流）为：<a href="https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="sponsored nofollow noopener noreferrer">前往边缘节点官方注册入口</a>。建议复制或在系统自带浏览器（Chrome、Safari、Edge）中直接打开，避免被社交软件内置浏览器拦截。
 
 ### 2. 优惠码 `xk808` 一定能打 8 折吗？适用于不限时套餐吗？
 `xk808` 是本站从公开品牌资料库交叉核对到的 8 折优惠码线索。不同服务商对优惠码的适用范围（如是否仅限月付首单、是否排除限时年付或一次性流量包）会随活动周期动态调整，最终折扣金额请以官网结算页实测结果为准。
@@ -200,7 +200,7 @@ description: 边缘节点（EdgeNova）完整品牌档案：全线 IPLC 专线�
 
 <div style="margin: 24px 0;">
   <a
-    href="https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9"
+    href="https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9"
     target="_blank"
     rel="sponsored nofollow noopener noreferrer"
     class="tizi-cta-btn tizi-cta-gold"

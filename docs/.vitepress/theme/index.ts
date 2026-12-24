@@ -17,6 +17,32 @@ import BrandSourcesBox from './components/BrandSourcesBox.vue';
 import HomePortalSections from './components/HomePortalSections.vue';
 import SelectionWizard from './components/SelectionWizard.vue';
 import KnowledgeGraph from './components/KnowledgeGraph.vue';
+import { EDGENOVA_AFFILIATE_URLS } from '../../../src/data/brands';
+
+const EDGENOVA_SET = new Set(EDGENOVA_AFFILIATE_URLS);
+
+function installAffiliateRandomizer() {
+  if (typeof window === 'undefined') return;
+  const win = window as typeof window & { __edgenovaRandomBound?: boolean };
+  if (win.__edgenovaRandomBound) return;
+  win.__edgenovaRandomBound = true;
+
+  const randomizeAnchor = (event: Event) => {
+    const target = event.target as Element | null;
+    const anchor = target?.closest?.('a[href]') as HTMLAnchorElement | null;
+    if (!anchor) return;
+    const href = anchor.getAttribute('href') || '';
+    if (!EDGENOVA_SET.has(href)) return;
+    const nextUrl =
+      EDGENOVA_AFFILIATE_URLS[Math.floor(Math.random() * EDGENOVA_AFFILIATE_URLS.length)];
+    anchor.href = nextUrl;
+  };
+
+  document.addEventListener('click', randomizeAnchor, true);
+  document.addEventListener('auxclick', randomizeAnchor, true);
+}
+
+installAffiliateRandomizer();
 
 export default {
   extends: DefaultTheme,
